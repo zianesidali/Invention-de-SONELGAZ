@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sonelgaz Intervention</string>
+
+<string-array name="types_energie">
+    <item>Électricité</item>
+    <item>Gaz</item>
+</string-array>
+</resources>

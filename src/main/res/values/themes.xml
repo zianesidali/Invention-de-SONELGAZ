@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SonelgazIntervention" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorSecondary">#0055A4</item>
+        <item name="android:statusBarColor">#FF9800</item>
+    </style>
+</resources>

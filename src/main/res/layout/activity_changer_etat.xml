@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F9F9F9">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MISE À JOUR DU STATUT"
+        android:textColor="#FF9800"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1. Choisir l'intervention :"
+        android:textStyle="bold" />
+
+    <Spinner
+        android:id="@+id/spinner_inter_status"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2. Définir le nouvel état :"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rg_new_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@android:color/white">
+
+        <RadioButton android:id="@+id/rb_recue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reçue" />
+        <RadioButton android:id="@+id/rb_encours" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="En cours" />
+        <RadioButton android:id="@+id/rb_termine" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Terminée" />
+        <RadioButton android:id="@+id/rb_annule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Annulée" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_confirm_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mettre à jour l'intervention"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#FF9800"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

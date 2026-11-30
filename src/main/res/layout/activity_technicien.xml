@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FF9800"
+        android:padding="20dp"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Espace Technicien"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tv_welcome_tech"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Connecté en tant que : "
+            android:textColor="#B0BEC5" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="1"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_mes_interventions"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:text="Mes Missions Affectées"
+            android:layout_marginBottom="15dp"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#333333"
+            android:drawableStart="@android:drawable/ic_menu_myplaces"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/btn_mon_compte_tech"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:text="Mon Profil / Déconnexion"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#333333"
+            android:drawableStart="@android:drawable/ic_menu_info_details"
+            android:padding="10dp" />
+
+    </GridLayout>
+
+</LinearLayout>
